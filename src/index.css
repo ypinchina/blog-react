@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  background: linear-gradient(#aee2c1, #82bdFF, #aee2c1);
+}
+
+body {
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', 'Microsoft YaHei', 'WenQuanYi Micro Hei', sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: #555;
+}
+
+/* 动画定义 */
+@keyframes webload {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-webload {
+  animation: webload 1.5s ease-in-out 1s forwards;
+}
+
+/* 响应式容器 */
+@media (max-width: 768px) {
+  html {
+    font-size: 50%;
+  }
+}
